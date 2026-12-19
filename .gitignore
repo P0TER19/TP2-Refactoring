@@ -1,0 +1,22 @@
+# Fichiers compilés
+*.class
+out/
+target/
+
+# MySQL Connector/J : on garde seulement le driver et sa licence
+**/mysql-connector-j-*/*
+!**/mysql-connector-j-*/*.jar
+!**/mysql-connector-j-*/LICENSE
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Fichiers temporaires Office et système
+~$*
+Thumbs.db
+.DS_Store
